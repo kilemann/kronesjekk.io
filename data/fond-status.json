@@ -1,18 +1,18 @@
 {
-  "oppdatert": "2026-12-03T05:34:53+00:00",
+  "oppdatert": "2026-12-03T17:20:53+00:00",
   "kilde": "Morningstar",
   "fond": {
     "dnb-global-indeks-a": {
       "ok": true,
       "variant": 1,
-      "antall": 3977,
+      "antall": 3978,
       "forste": [
         "2010-09-24",
         100.0
       ],
       "siste": [
-        "2026-12-01",
-        864.2305
+        "2026-12-02",
+        867.4019
       ]
     }
   }
