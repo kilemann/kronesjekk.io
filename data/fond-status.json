@@ -1,16 +1,11 @@
 {
-  "oppdatert": "2026-12-05T14:41:28+00:00",
+  "oppdatert": "2026-12-08T04:27:40+00:00",
   "kilde": "Morningstar",
   "fond": {
     "dnb-global-indeks-a": {
-      "ok": true,
-      "variant": 1,
-      "antall": 3979,
-      "forste": [
-        "2010-09-24",
-        100.0
-      ],
-      "siste": [
+      "ok": false,
+      "feil": "variant 1: JSONDecodeError: Expecting value: line 1 column 1 (char 0); variant 2: JSONDecodeError: Expecting value: line 1 column 1 (char 0); variant 3: JSONDecodeError: Expecting value: line 1 column 1 (char 0); variant 4: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "siste_lagrede": [
         "2026-12-03",
         872.073
       ]
