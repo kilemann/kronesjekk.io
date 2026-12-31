@@ -1,30 +1,30 @@
 {
-  "oppdatert": "2026-12-31T13:28:42+00:00",
+  "oppdatert": "2026-12-31T21:25:58+00:00",
   "kilde": "Norges Bank",
   "kurser": {
     "DKK": {
-      "kurs": 142.09,
+      "kurs": 141.7,
       "enhet": 100,
-      "dato": "2026-12-30",
-      "forrige": 142.37
+      "dato": "2026-12-31",
+      "forrige": 142.09
     },
     "USD": {
-      "kurs": 10.0241,
+      "kurs": 10.0076,
       "enhet": 1,
-      "dato": "2026-12-30",
-      "forrige": 9.9826
+      "dato": "2026-12-31",
+      "forrige": 10.0241
     },
     "EUR": {
-      "kurs": 10.6225,
+      "kurs": 10.593,
       "enhet": 1,
-      "dato": "2026-12-30",
-      "forrige": 10.6435
+      "dato": "2026-12-31",
+      "forrige": 10.6225
     },
     "SEK": {
-      "kurs": 94.57,
+      "kurs": 94.35,
       "enhet": 100,
-      "dato": "2026-12-30",
-      "forrige": 94.71
+      "dato": "2026-12-31",
+      "forrige": 94.57
     }
   }
 }
